@@ -1,0 +1,9 @@
+math-raw.csv
+math-cleaned.csv
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.DS_Store
+.ipynb_checkpoints/
+Rplots.pdf
