@@ -1,0 +1,3 @@
+"Method","MAE","RMSE","R2"
+"Use G2 unchanged",1.139241,2.3276,0.779921
+"Linear regression",1.226164,2.172651,0.808247
